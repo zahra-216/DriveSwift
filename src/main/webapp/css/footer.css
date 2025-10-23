@@ -1,0 +1,152 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f3f4f6;
+    margin: 0;
+}
+
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex-grow: 1; 
+}
+
+.footer {
+    background-color: #3d358c;
+    color: white;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    width: 100%;
+    margin-top : 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.footer-section {
+    text-align: left;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.footer_logo {
+    margin-right: 8px;
+}
+
+.logo-text {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+}
+
+.company-description {
+    color: #d1d5db;
+    margin-bottom: 24px;
+}
+
+.social-links {
+    display: flex;
+    gap: 16px;
+}
+
+.social-link {
+    color: #d1d5db;
+    text-decoration: none;
+    transition-property: color;
+    transition-duration: 0.2s;
+}
+
+.social-link:hover {
+    color: #8a79f0;
+}
+
+.social-icon {
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.footer-heading {
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.footer-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-link {
+    color: #d1d5db;
+    text-decoration: none;
+    transition-property: color;
+    transition-duration: 0.2s;
+}
+
+.footer-link:hover {
+    color: black;
+}
+
+.contact-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+}
+
+.contact-icon {
+    margin-right: 14px;
+    color: white
+}
+
+.contact-text {
+    color: #d1d5db;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.copyright {
+    margin-top: 32px;
+    text-align: center;
+    color: #9ca3af; 
+    font-size: 14px;
+    line-height: 20px;
+}

@@ -1,0 +1,102 @@
+@charset "UTF-8";
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #f3f4f6;
+    margin: 0;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 26px;
+    text-align: center;
+    width: 100%;
+    font-size: 24px;
+}
+
+form {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 550px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+tr {
+    border-bottom: 1px solid #ddd;
+}
+
+tr:last-child {
+    border-bottom: none;
+}
+
+td {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td:first-child {
+    font-weight: bold;
+    width: 30%;
+    background-color: #f0f0f0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    width: calc(100% - 18px);
+    padding: 8px;
+    margin-top: 3px;
+    margin-bottom: 8px;
+    border: 1px solid black;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+    height: auto;
+}
+
+input[type="text"]:read-only,
+input[type="email"]:read-only,
+input[type="tel"]:read-only {
+    background-color: #eee;
+    border: 1px solid #ddd;
+    color: #777;
+}
+
+input[type="submit"] {
+    background-color: #4338ca;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    width: auto;
+    display: block;
+    margin-top: 5px; 
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 8px;
+}
+
+input[type="submit"]:hover {
+    background-color: #1A237E;
+}

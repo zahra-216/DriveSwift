@@ -1,0 +1,81 @@
+@charset "UTF-8";
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(6px);     
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+.container {
+  background-color: #fff;
+  width: 400px;
+  margin: 100px auto;
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  position: relative;
+  z-index: 999;
+}
+
+
+.container h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+
+p {
+  text-align: center;
+  font-size: 18px;
+  color: rgb(10, 112, 40);
+  margin-top: 30px;
+}
+
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.yes-button {
+  background-color: #005bbf;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.yes-button:hover {
+  background-color: rgb(13, 3, 135);
+}
+
+
+.no-button {
+  background-color: #dc3545;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.no-button:hover {
+  background-color: rgb(129, 22, 33);
+}
+
+
+.message {
+  margin-top: 20px;
+  font-weight: bold;
+  color: green;
+}

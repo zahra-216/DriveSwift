@@ -1,0 +1,91 @@
+@charset "UTF-8";
+
+* {
+	padding : 0;
+	margin : 0;
+}
+
+body {
+	background : white;
+	font-family : "Roboto", sans-serif;
+}
+
+.main_container {
+    display : flex;
+	align-items : center;
+	justify-content : center;
+    width: 100%;
+    height: 110vh;
+}
+
+.booking_container {
+	position : relative;
+	width : 500px;
+	height :  auto;
+	background : #f4f4f4;
+	border-radius : 8px;
+	box-shadow: 0 4px 8px 2px rgba(0, 0, 0, 0.2);
+}
+
+.booking_header {
+	padding-top : 20px;
+	margin-top : 10px;
+	font-size : 32px;
+	font-weight : bold;
+	color : #130f40;
+	text-align : center;
+}
+
+.booking-form {
+	padding : 15px 40px;
+}
+
+.booking-form input {
+	font-size : 14px;
+}
+
+.booking-form .input-name {
+	font-size : 16.2px;
+	color : #130f40;
+	margin : 5px 0;
+	display : block;
+}
+
+.booking-form input[type="text"],
+.booking-form input[type="date"] {
+	height : 37px;
+	width : calc(100% - 10px);
+	padding : 0 4.5px;
+	font-size : 14px;
+	outline : none;
+	border : 1px solid silver;
+	border-radius : 8px;
+	box-sizing: border-box;
+}
+
+
+.booking-form .btn {
+	margin : 19px 0 20px 0;
+	height : 40px;
+	width : 100%;
+	font-size : 18px;
+	color : white;
+	outline : none;
+	cursor : pointer;
+	font-weight : bold;
+	background : #4338ca;
+	border-radius : 8px;
+	border : 1px solid #3949AB;
+	transition : 0.5s;
+}
+
+.booking-form .btn:hover {
+	background : #1A237E;
+}
+
+.booking-form p{
+	color : black;
+	text-decoration : none;
+	margin-bottom : 10px;
+	text-align : center;
+}
